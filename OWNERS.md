@@ -17,3 +17,4 @@ maintainers.
 * Sergen Yalcin <sergen@upbound.io> ([sergenyalcin](https://github.com/sergenyalcin))
 * Fatih Turken <fatih@upbound.io> ([turkenf](https://github.com/turkenf)))
 * Alper Ulucinar <alper@upbound.io> ([ulucinar](https://github.com/ulucinar))
+* Bob Haddleton <bob.haddleton@nokia.com> ([bobh66](https://github.com/bobh66))
